@@ -26,11 +26,16 @@ My research focuses on advancing Artificial Intelligence and Machine Learning to
 
 ## Recent News
 
+- **[Nov 2026]** Our new paper of Looped Transformers is now on [Arxiv](https://arxiv.org/abs/2611.35712).
 - **[Aug 2026]** I officially start my PhD at Georgia Tech.
 - **[Jan 2026]** Two papers are accepted to ICLR 2026 and one paper is accepted to Neurocomputing.
 
 
 ## Selected Preprints
+
+[Looped Transformers: When Does Recurrence Pay Off?](https://arxiv.org/abs/2611.35712) <br/>
+Under review <br/>
+*__Minh Le__\*, Truong Giang Doan\*, Bao-Ngoc Dao\*, Minh Chu Xuan\*, Binh Anh Nguyen\*, Pham Chau Long\*, Huy Huu Nguyen\*, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan Celine Lin, Linh Ngo Van*<br/>
 
 [Leveraging Hierarchical Taxonomies in Prompt-based Continual Learning](https://arxiv.org/abs/2410.04327) <br/>
 Under review <br/>
