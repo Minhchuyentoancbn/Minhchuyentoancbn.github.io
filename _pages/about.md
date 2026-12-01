@@ -33,7 +33,7 @@ My research focuses on advancing Artificial Intelligence and Machine Learning to
 
 ## Selected Preprints
 
-[Looped Transformers: When Does Recurrence Pay Off?](https://arxiv.org/abs/2611.35712) <br/>
+[Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712) <br/>
 Under review <br/>
 *__Minh Le__\*, Truong Giang Doan\*, Bao-Ngoc Dao\*, Minh Chu Xuan\*, Binh Anh Nguyen\*, Pham Chau Long\*, Huy Huu Nguyen\*, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan Celine Lin, Linh Ngo Van*<br/>
 

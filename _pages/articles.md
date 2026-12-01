@@ -15,7 +15,7 @@ redirect_from:
 
 ## Preprints
 
-**[P.1]** [Looped Transformers: When Does Recurrence Pay Off?](https://arxiv.org/abs/2611.35712). <br/>
+**[P.1]** [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712). <br/>
 *Under review*. <br/>
 <b>Minh Le\*</b>, Truong Giang Doan\*, Bao-Ngoc Dao\*, Minh Chu Xuan\*, Binh Anh Nguyen\*, Pham Chau Long\*, Huy Huu Nguyen\*, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan Celine Lin, Linh Ngo Van
 
