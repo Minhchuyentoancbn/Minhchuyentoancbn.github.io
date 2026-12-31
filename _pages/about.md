@@ -35,7 +35,7 @@ My research focuses on advancing Artificial Intelligence and Machine Learning to
 ## Selected Preprints
 
 [Don’t Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation](https://arxiv.org/abs/2612.47477) <br/>
-arXiv preprint, 2026 <br/>
+Under review <br/>
 *__Minh Le__, Yong Liu, Yingyan Celine Lin*<br/>
 
 [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712) <br/>
