@@ -15,11 +15,15 @@ redirect_from:
 
 ## Preprints
 
-**[P.1]** [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712). <br/>
+**[P.1]** [Don’t Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation](https://arxiv.org/abs/2612.47477). <br/>
+*arXiv preprint, 2026*. <br/>
+<b>Minh Le</b>, Yong Liu, Yingyan Celine Lin
+
+**[P.2]** [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712). <br/>
 *Under review*. <br/>
 <b>Minh Le\*</b>, Truong Giang Doan\*, Bao-Ngoc Dao\*, Minh Chu Xuan\*, Binh Anh Nguyen\*, Pham Chau Long\*, Huy Huu Nguyen\*, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan Celine Lin, Linh Ngo Van
 
-**[P.2]** [Leveraging Hierarchical Taxonomies in Prompt-based Continual Learning](https://arxiv.org/abs/2410.04327). <br/>
+**[P.3]** [Leveraging Hierarchical Taxonomies in Prompt-based Continual Learning](https://arxiv.org/abs/2410.04327). <br/>
 *Under review*. <br/>
 Quyen Tran, Hoang Phan\*, <b>Minh Le\*</b>, Tuan Truong, Dinh Phung, Linh Ngo, Thien Nguyen, Nhat Ho, Trung Le
 

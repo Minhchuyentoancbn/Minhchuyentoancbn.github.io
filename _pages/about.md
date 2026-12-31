@@ -26,12 +26,17 @@ My research focuses on advancing Artificial Intelligence and Machine Learning to
 
 ## Recent News
 
+- **[Dec 2026]** Our paper on [CoSi](https://minhchuyentoancbn.github.io/CoSi-Project/) for continual learning in diffusion language models is now on [arXiv](https://arxiv.org/abs/2612.47477).
 - **[Nov 2026]** Our new paper of Looped Transformers is now on [Arxiv](https://arxiv.org/abs/2611.35712).
 - **[Aug 2026]** I officially start my PhD at Georgia Tech.
 - **[Jan 2026]** Two papers are accepted to ICLR 2026 and one paper is accepted to Neurocomputing.
 
 
 ## Selected Preprints
+
+[Don’t Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation](https://arxiv.org/abs/2612.47477) <br/>
+arXiv preprint, 2026 <br/>
+*__Minh Le__, Yong Liu, Yingyan Celine Lin*<br/>
 
 [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712) <br/>
 Under review <br/>
